@@ -6,13 +6,14 @@ An alarm clock (digital) that is set to my own selected time. It also has a cloc
 
 ## Journal 
 
-July 4 2026 
+July 4 2026 - 0.5 hours
 
 - Ideation of my project
 Worked on ideating for my project and determining what I will have and not have. I also determined how I would design my wiring diagram. 
 
 
-July 6 2026 
+July 6 2026 - 2.5 hours
+
 - Created Wiring Diagram
 I was able to use JS Paint, and I created a wiring diagram for my alarm clock. It includes the display, the mini-board, the buzzer, and the three switches.
 
